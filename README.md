@@ -64,7 +64,7 @@ fra fanen Actions) og lægger spillet i mappen `stavemester/` på KidsGames' Git
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+See [CHANGELOG.md](https://github.com/kreaton/Stavemester/blob/changelog/CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
 
 ## License & Authorship
 
