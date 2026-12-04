@@ -62,6 +62,10 @@ dotnet run --project src/Stavemester
 fra fanen Actions) og lægger spillet i mappen `stavemester/` på KidsGames' GitHub Pages:
 <https://kreaton.github.io/KidsGames/stavemester/>. Den bruger repository secret `PAGES_DEPLOY_KEY`.
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
